@@ -1,0 +1,7 @@
+name: spring-data-jpa
+version: 1.0.0
+description: Spring Data JPA guidance for repositories, projections, and persistence boundary patterns.
+author: Juan Manuel Tartaglia
+license: MIT
+type: skill
+target: all
